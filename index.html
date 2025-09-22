@@ -1,22 +1,169 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>       </title>
-<style type=“text/css”>
-<!--
-h1	{text-align:center;
-	font-family:Arial, Helvetica, Sans-Serif;
-	}
-p	{text-indent:20px;
-	}
--->
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivana Escobar - Computational Oceanography</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #ffffff;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .profile-photo {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 4px solid #2c3e50;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .photo-placeholder {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            background-color: #ecf0f1;
+            border: 4px solid #2c3e50;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: #7f8c8d;
+            font-size: 14px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 2.2em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-weight: normal;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .links-section {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .links-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .links-list li {
+            margin-bottom: 15px;
+        }
+
+        .links-list a {
+            display: block;
+            padding: 12px 20px;
+            text-decoration: none;
+            color: #2c3e50;
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            font-size: 1.1em;
+        }
+
+        .links-list a:hover {
+            background-color: #e9ecef;
+            border-color: #2c3e50;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .link-icon {
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 15px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .profile-photo,
+            .photo-placeholder {
+                width: 200px;
+                height: 200px;
+            }
+            
+            .links-list a {
+                font-size: 1em;
+                padding: 10px 15px;
+            }
+        }
+    </style>
 </head>
-<body bgcolor = “#333F48” text = “#FFFFFF”>
-<h1>Ivana Escobar Casterlin</h1>
-<p> Website init May 2020 </p>
-<p>When you are satisfied with your page, you can select all text in the
-textarea and copy it to a new text file, with an extension of
-either <b>.htm</b> or <b>.html</b>, depending on your Operating System.
-This file can then be moved to your Web server.</p>
+<body>
+    <div class="header">
+        <div class="photo-placeholder">
+            Photo placeholder<br>
+            (Please add image1)
+        </div>
+        <h1>Ivana Escobar</h1>
+        <p class="subtitle">Computational Oceanography</p>
+    </div>
+
+    <div class="links-section">
+        <ul class="links-list">
+            <li>
+                <a href="https://www.oden.utexas.edu/people/directory/Ivana-Escobar/" target="_blank">
+                    <span class="link-icon">🏛️</span>Oden Institute Page
+                </a>
+            </li>
+            <li>
+                <a href="https://scholar.google.com/citations?hl=en&user=Zi4RY_4AAAAJ&view_op=list_works&sortby=pubdate" target="_blank">
+                    <span class="link-icon">📚</span>Google Scholar
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/ivanaescobar/" target="_blank">
+                    <span class="link-icon">💼</span>LinkedIn
+                </a>
+            </li>
+            <li>
+                <a href="https://crios-ut.github.io" target="_blank">
+                    <span class="link-icon">🌊</span>CRIOS Group
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/IvanaEscobar" target="_blank">
+                    <span class="link-icon">💻</span>GitHub
+                </a>
+            </li>
+        </ul>
+    </div>
 </body>
 </html>
