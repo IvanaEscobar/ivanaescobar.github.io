@@ -1,1 +1,1 @@
-https://ivanaescobar.github.io/public_html/
+https://ivanaescobar.github.io
