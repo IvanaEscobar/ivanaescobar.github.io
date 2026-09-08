@@ -1,4 +1,4 @@
-# Ivana Escobar — personal website
+# Ivana Escobar personal website
 
 Live site: <https://ivanaescobar.github.io>
 
