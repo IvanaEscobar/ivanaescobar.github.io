@@ -3,177 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ivana Escobar - Computational Oceanographer</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: #232323;       /* Dark gray for sections */
-            color: #FFFFFF;                  /* White text */
-            font-family: 'Lato', 'Roboto', Arial, sans-serif;
-            line-height: 1.6;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-
-        .header {
-            background-color: #232323;       /* Dark gray for sections */
-            color: #FFFFFF;                  /* White text */
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .profile-photo {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            object-fit: cover;
-            margin-bottom: 20px;
-            border: 4px solid #0084D4;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-
-        .photo-placeholder {
-            width: 250px;              /* Set desired diameter */
-            height: 250px;             /* Set desired diameter */
-            border-radius: 50%;        /* Makes container circular */
-            background-color: #ecf0f1;
-            border: 4px solid #0084D4;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 20px;
-            color: #7f8c8d;
-            font-size: 14px;
-            text-align: center;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-            overflow: hidden;          /* Hides image overflow */
-        }
-        
-        .photo-placeholder img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;         /* Ensures image fills container and is cropped */
-          border-radius: 50%;        /* Ensures image itself is circular */
-          display: block;
-        }
-
-        h1 {
-            font-size: 2.2em;
-            color: #0084D4;
-            margin-bottom: 10px;
-            font-weight: normal;
-        }
-
-        .subtitle {
-            font-size: 1.2em;
-            color: #7f8c8d;
-            margin-bottom: 30px;
-            font-style: italic;
-        }
-
-        .links-section {
-            max-width: 500px;
-            margin: 0 auto;
-        }
-
-        .links-list {
-            list-style: none;
-            padding: 0;
-        }
-
-        .links-list li {
-            margin-bottom: 15px;
-        }
-
-        .links-list a {
-            display: block;
-            padding: 12px 20px;
-            text-decoration: none;
-            color: #1A2637;       /* Oden Institute dark blue */
-            background-color: #7f8c8d;
-            border: 1px solid #1A2637;
-            border-radius: 5px;
-            transition: all 0.3s ease;
-            font-size: 1.1em;
-        }
-
-        .links-list a:hover {
-            background-color: #e9ecef;
-            border-color: #2c3e50;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-
-        .link-icon {
-            margin-right: 10px;
-            font-weight: bold;
-        }
-
-        @media (max-width: 600px) {
-            body {
-                padding: 20px 15px;
-            }
-            
-            h1 {
-                font-size: 1.8em;
-            }
-            
-            .profile-photo,
-            .photo-placeholder {
-                width: 200px;
-                height: 200px;
-            }
-            
-            .links-list a {
-                font-size: 1em;
-                padding: 10px 15px;
-            }
-        }
-    </style>
+    <meta name="description" content="The personal website of computational oceanographer Ivana Escobar.">
+    <title>Ivana Escobar | Computational Oceanographer</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="header">
-        <div class="photo-placeholder">
-            <img src="assets/ivanaescobar.jpg" alt="Ivana Escobar" />
-        </div>
-        <h1>Ivana Escobar</h1>
-        <p class="subtitle">Computational Oceanographer</p>
-    </div>
-
-    <div class="links-section">
-        <ul class="links-list">
-            <li>
-                <a href="https://github.com/IvanaEscobar" target="_blank">
-                    <span class="link-icon">💻</span>GitHub
-                </a>
-            </li>
-            <li>
-                <a href="https://scholar.google.com/citations?hl=en&user=Zi4RY_4AAAAJ&view_op=list_works&sortby=pubdate" target="_blank">
-                    <span class="link-icon">📚</span>Google Scholar
-                </a>
-            </li>
-            <li>
-                <a href="https://www.linkedin.com/in/ivanaescobar/" target="_blank">
-                    <span class="link-icon">💼</span>LinkedIn
-                </a>
-            </li>
-            <li>
-                <a href="https://crios-ut.github.io" target="_blank">
-                    <span class="link-icon">🌊</span>CRIOS Group
-                </a>
-            </li>
-            <li>
-                <a href="https://www.oden.utexas.edu/people/directory/Ivana-Escobar/" target="_blank">
-                    <span class="link-icon">🏛️</span>Oden Institute
-                </a>
-            </li>
-        </ul>
-    </div>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <a class="site-name" href="index.html">Ivana Escobar</a>
+        <nav aria-label="Primary navigation">
+            <ul class="nav-list">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="outreach.html">Outreach</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main-content">
+        <section class="hero" aria-labelledby="intro-heading">
+            <img class="profile-photo" src="assets/ivanaescobar-600.jpg" width="600" height="600" alt="Portrait of Ivana Escobar">
+            <div class="hero-copy">
+                <p class="eyebrow">Computational Oceanographer</p>
+                <h1 id="intro-heading">Understanding our oceans through computation</h1>
+                <p class="intro">I am a research scientist who uses computational approaches to study the ocean.</p>
+                <p>Explore my publications, code, professional profiles, and research connections below.</p>
+            </div>
+        </section>
+        <section class="section" aria-labelledby="connect-heading">
+            <div class="section-heading">
+                <p class="eyebrow">Profiles &amp; affiliations</p>
+                <h2 id="connect-heading">Connect and learn more</h2>
+            </div>
+            <ul class="link-grid">
+                <li><a href="https://github.com/IvanaEscobar" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span class="link-description">Code and projects</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                <li><a href="https://scholar.google.com/citations?hl=en&amp;user=Zi4RY_4AAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer"><span>Google Scholar</span><span class="link-description">Publications and citations</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                <li><a href="https://www.linkedin.com/in/ivanaescobar/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span class="link-description">Professional profile</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                <li><a href="https://crios-ut.github.io" target="_blank" rel="noopener noreferrer"><span>CRIOS</span><span class="link-description">Research group</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                <li><a href="https://www.oden.utexas.edu/people/directory/ivana-escobar-1496/" target="_blank" rel="noopener noreferrer"><span>Oden Institute</span><span class="link-description">Student profile</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            </ul>
+        </section>
+    </main>
+    <footer class="site-footer"><p>&copy; 2026 Ivana Escobar</p></footer>
 </body>
 </html>
